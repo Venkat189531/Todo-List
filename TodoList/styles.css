@@ -33,8 +33,6 @@ body {
     position: relative;
     overflow-x: hidden;
 }
-
-/* Background decoration blobs */
 .background-decor {
     position: absolute;
     top: 0;
@@ -305,8 +303,6 @@ input[type="text"]::placeholder {
 .task-item:focus-within .task-actions {
     opacity: 1;
 }
-
-/* On mobile, always show actions or handle differently - here kept simple for clean look */
 @media (max-width: 600px) {
     .task-actions {
         opacity: 1;
@@ -349,7 +345,6 @@ input[type="text"]::placeholder {
     opacity: 0.5;
 }
 
-/* Editing State */
 .task-item.editing .task-text {
     display: none;
 }
@@ -363,3 +358,4 @@ input[type="text"]::placeholder {
     font-size: 1rem;
     outline: none;
 }
+

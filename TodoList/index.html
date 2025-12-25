@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List | Premium Task Manager</title>
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-decor"></div>
+    <div class="container">
+        <header>
+            <h1>My Tasks</h1>
+            <p id="date-display">Today</p>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="task-input" placeholder="What needs to be done?" autocomplete="off">
+            <button id="add-btn" aria-label="Add task">
+                <i class="fa-solid fa-plus"></i>
+            </button>
+        </div>
+
+        <div class="controls">
+            <div class="stats">
+                <span id="items-left">0 items left</span>
+            </div>
+            <div class="filters">
+                <span class="filter active" data-filter="all">All</span>
+                <span class="filter" data-filter="active">Active</span>
+                <span class="filter" data-filter="completed">Completed</span>
+            </div>
+        </div>
+
+        <ul id="task-list" class="task-list">
+            <!-- Tasks will be injected here via JavaScript -->
+        </ul>
+        
+        <div class="empty-state" id="empty-state" style="display: none;">
+            <i class="fa-solid fa-clipboard-check"></i>
+            <p>All clean! No tasks found.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
